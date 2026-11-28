@@ -17,9 +17,25 @@
     <header><div><p>TODAY <b id="date"></b></p><h1>Good evening.</h1></div><button class="new-chat" id="new-chat">＋ New conversation</button></header>
     <section class="workspace">
       <div class="welcome" id="welcome">
-        <div class="lulu-mark"><span></span><span></span><span></span></div>
+        <div class="bear-stage" id="bear" aria-label="Animated Lulu teddy bear">
+          <div class="bear-shadow"></div>
+          <div class="bear">
+            <span class="ear ear-left"></span><span class="ear ear-right"></span>
+            <span class="bear-head">
+              <i class="eye eye-left"></i><i class="eye eye-right"></i>
+              <span class="muzzle"></span><i class="nose"></i><i class="bear-mouth"></i>
+              <span class="cheek cheek-left"></span><span class="cheek cheek-right"></span>
+            </span>
+            <span class="bear-body"><i class="belly"></i></span>
+            <span class="arm arm-left"></span><span class="arm arm-right"></span>
+          </div>
+        </div>
         <p>PERSONAL ASSISTANT</p>
         <h2>How can I help you think?</h2>
+        <div class="voice-controls">
+          <button type="button" id="voice-mode" aria-pressed="false"><span>◖</span> Voice replies <small>Off</small></button>
+          <button type="button" id="voice-input"><span>●</span> Talk to Lulu <small>Use microphone</small></button>
+        </div>
         <div class="prompts">
           <button data-prompt="Help me plan a productive day"><i>◎</i><b>Plan my day</b><small>Build a clear, realistic schedule</small></button>
           <button data-prompt="Summarise and clarify an idea for me"><i>◇</i><b>Develop an idea</b><small>Explore alternatives and implications</small></button>
@@ -28,7 +44,7 @@
       </div>
       <section id="chat" aria-live="polite"></section>
     </section>
-    <form id="composer"><label for="message">Message Lulu</label><div><input id="message" autocomplete="off" placeholder="Ask, plan or explore..."><button aria-label="Send message">↑</button></div><small>Run locally with <a href="http://127.0.0.1:5401/">Lulu 5401</a></small></form>
+    <form id="composer"><label for="message">Message Lulu <span id="voice-status" role="status">Voice mode off</span></label><div><input id="message" autocomplete="off" placeholder="Ask, plan or explore..."><button type="button" class="composer-voice" id="voice-mode-chat" aria-label="Toggle spoken replies">◖</button><button type="button" id="mic-button" aria-label="Speak your message">🎙</button><button aria-label="Send message">↑</button></div><small>Spoken replies use your browser’s available voice. Audio stays on this device.</small></form>
   </main>
   <script src="app.js"></script>
 </body>
