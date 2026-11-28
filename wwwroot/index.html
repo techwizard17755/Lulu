@@ -1,2 +1,35 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lulu</title><link rel="stylesheet" href="/styles.css"></head>
-<body><aside><div class="portrait">L</div><h1>Lulu</h1><p>Independent-style personal assistant</p><nav><button class="active">Conversation</button><button id="memory">Memory</button><button id="profile">Profile</button></nav></aside><main><header><p>Personal workspace</p><h2 id="title">Conversation</h2></header><section id="chat"></section><form id="composer"><input id="message" placeholder="Talk with Lulu…"><button>Send</button></form></main><script src="/app.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111722">
+  <title>Lulu — Personal Intelligence</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside>
+    <a class="brand" href="./"><div class="portrait">L</div><div><b>LULU</b><small>PERSONAL INTELLIGENCE</small></div></a>
+    <nav><button class="active" id="conversation"><i>⌂</i><span>Conversation</span></button><button id="memory"><i>⌘</i><span>Memory</span></button><button id="profile"><i>◯</i><span>Profile</span></button></nav>
+    <div class="status-card"><i></i><div><b>Local connection</b><small>Virtuoso required</small></div></div>
+  </aside>
+  <main>
+    <header><div><p>TODAY <b id="date"></b></p><h1>Good evening.</h1></div><button class="new-chat" id="new-chat">＋ New conversation</button></header>
+    <section class="workspace">
+      <div class="welcome" id="welcome">
+        <div class="lulu-mark"><span></span><span></span><span></span></div>
+        <p>PERSONAL ASSISTANT</p>
+        <h2>How can I help you think?</h2>
+        <div class="prompts">
+          <button data-prompt="Help me plan a productive day"><i>◎</i><b>Plan my day</b><small>Build a clear, realistic schedule</small></button>
+          <button data-prompt="Summarise and clarify an idea for me"><i>◇</i><b>Develop an idea</b><small>Explore alternatives and implications</small></button>
+          <button data-prompt="Research a topic and present the evidence"><i>⌕</i><b>Research a topic</b><small>Find, compare and cite sources</small></button>
+        </div>
+      </div>
+      <section id="chat" aria-live="polite"></section>
+    </section>
+    <form id="composer"><label for="message">Message Lulu</label><div><input id="message" autocomplete="off" placeholder="Ask, plan or explore..."><button aria-label="Send message">↑</button></div><small>Run locally with <a href="http://127.0.0.1:5401/">Lulu 5401</a></small></form>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
