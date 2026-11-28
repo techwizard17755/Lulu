@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#111722">
   <title>Lulu — Personal Intelligence</title>
-  <link rel="stylesheet" href="styles.css?v=voice-20261128">
+  <link rel="stylesheet" href="styles.css?v=cloudflare-ai-20261128">
 </head>
 <body>
   <aside>
     <a class="brand" href="./"><div class="portrait">L</div><div><b>LULU</b><small>PERSONAL INTELLIGENCE</small></div></a>
     <nav><button class="active" id="conversation"><i>⌂</i><span>Conversation</span></button><button id="memory"><i>⌘</i><span>Memory</span></button><button id="profile"><i>◯</i><span>Profile</span></button></nav>
-    <div class="status-card"><i></i><div><b>Local connection</b><small>Virtuoso required</small></div></div>
+    <div class="status-card"><i></i><div><b id="connection-title">Local connection</b><small id="connection-detail">Virtuoso required</small></div></div>
   </aside>
   <main>
     <header><div><p>TODAY <b id="date"></b></p><h1>Good evening.</h1></div><button class="new-chat" id="new-chat">＋ New conversation</button></header>
@@ -44,8 +44,9 @@
       </div>
       <section id="chat" aria-live="polite"></section>
     </section>
-    <form id="composer"><label for="message">Message Lulu <span id="voice-status" role="status">Voice mode off</span></label><div><input id="message" autocomplete="off" placeholder="Ask, plan or explore..."><button type="button" class="composer-voice" id="voice-mode-chat" aria-label="Toggle spoken replies">◖</button><button type="button" id="mic-button" aria-label="Speak your message">🎙</button><button aria-label="Send message">↑</button></div><small>Spoken replies use your browser’s available voice. Audio stays on this device.</small></form>
+    <form id="composer"><label for="message">Message Lulu <span id="voice-status" role="status">Voice mode off</span></label><div><input id="message" autocomplete="off" placeholder="Ask, plan or explore..."><button type="button" class="composer-voice" id="voice-mode-chat" aria-label="Toggle spoken replies">◖</button><button type="button" id="mic-button" aria-label="Speak your message">🎙</button><button aria-label="Send message">↑</button></div><div id="turnstile-wrap" hidden><span>Verify to use public chat</span><div id="turnstile"></div></div><small id="hosted-ai-note" hidden>Hosted replies use Cloudflare Qwen 3.8 27B. Messages are sent to Cloudflare for inference; private Virtuoso memories, workspace, tools, and chat history are not connected.</small><small>Spoken replies use your browser’s available voice. Audio stays on this device.</small></form>
   </main>
-  <script src="app.js?v=voice-20261128"></script>
+  <script src="config.js?v=cloudflare-ai-20261128"></script>
+  <script src="app.js?v=cloudflare-ai-20261128"></script>
 </body>
 </html>
